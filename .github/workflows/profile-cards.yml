@@ -29,5 +29,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/cards
+          git add -f profile/cards
           if git diff --cached --quiet; then echo "no changes"; else git commit -m "chore: refresh profile cards" && git push; fi
