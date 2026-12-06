@@ -38,16 +38,16 @@ ROLES = ["Building with Python.", "Exploring Artificial Intelligence.",
          "Experimenting with Multi-Agent Systems.", "Turning ideas into working projects."]
 STATUS = "building AI agents"
 EMAIL = "rohaanmangi16@gmail.com"
-LINKEDIN = "https://www.linkedin.com/in/rohaan-mangi-016891347"
+LINKEDIN = "https://www.linkedin.com/in/rohaanmangi"
 FOOTER = "Open to ideas and collaboration. Let's build something intelligent."
-CHAT = [("So, who are you?", "I'm Rohaan, a Python developer who turns AI ideas into working software."),
-        ("What's your craft?", "Multi-agent systems, RAG assistants and data stories that go from notebook to real product."),
-        ("What drives you?", "Taking a messy problem and shipping a clean, intelligent solution."),
-        ("What's the mission?", "To engineer AI that is useful, reliable and built to solve real problems.")]
-STACK = [("languages · ai & ml", A1, ["Python", "JavaScript", "HTML", "CSS", "PyTorch", "TensorFlow", "Scikit-Learn", "Pandas", "NumPy"]),
-         ("ai engineering", A3, ["LangChain", "LangGraph", "MCP", "RAG", "FastAPI"]),
-         ("data & tools", A2, ["PostgreSQL", "MySQL", "SQLite", "Git", "GitHub", "Postman", "VS Code", "Figma"])]
-ORBIT = ["Python", "PyTorch", "TensorFlow", "Scikit-Learn", "LangChain", "LangGraph", "FastAPI", "PostgreSQL"]
+CHAT = [("Hey Rohaan, what's your technical focus?", "AI engineering: making language models genuinely useful by giving them structure, memory and the right context to work with."),
+        ("What are you learning right now?", "Python for AI, going deeper into LLMs, RAG and agent frameworks, and building something with every new concept."),
+        ("What have you built so far?", "AI agent systems, a retrieval-based assistant and data analysis work. Each one taught me something I now use everywhere."),
+        ("Where are you headed?", "Towards AI engineering roles where I can design agent-based systems and turn ideas into products people actually use.")]
+STACK = [("PYTHON & DATA", A1, ["Python", "Pandas", "NumPy", "Scikit-Learn", "PostgreSQL", "MySQL", "SQLite"]),
+         ("AI ENGINEERING", A3, ["LangChain", "LangGraph", "MCP", "RAG", "FastAPI"]),
+         ("FRONTEND & TOOLS", A2, ["JavaScript", "HTML", "CSS", "Git", "GitHub", "VS Code", "Figma"])]
+ORBIT = ["Python", "LangChain", "LangGraph", "MCP", "FastAPI", "PostgreSQL", "Pandas", "Scikit-Learn"]
 PROJECTS = [
     dict(repo="AI-Development-Agents", lang="Python", flow=["plan", "write", "review"], color=A1,
          desc="Describe a Python program and a supervised team of AI agents plans it, writes it and reviews it, with live progress.",
@@ -55,12 +55,6 @@ PROJECTS = [
     dict(repo="Xander-Langgraph-Bot", lang="Python", flow=["query", "supervisor", "worker"], color=A3,
          desc="Customer support chatbot for a demo restaurant: a LangGraph supervisor routes menu, complaint and discount questions to worker agents.",
          tech=["LangGraph", "FastAPI", "Next.js", "SQLite"]),
-    dict(repo="Xander-Restaurant-AI-Assistant", lang="Jupyter Notebook", flow=["query", "retrieve", "generate"], color=A2,
-         desc="Restaurant support assistant built on Retrieval-Augmented Generation: it answers from a knowledge base and uses function calling.",
-         tech=["Python", "OpenRouter", "ChromaDB", "RAG"]),
-    dict(repo="EDA-Project", lang="Jupyter Notebook", flow=["load", "explore", "visualize"], color=A4,
-         desc="What shapes a tip? Exploratory analysis of 244 restaurant bills: tip percentages, correlations and outlier checks, with charts.",
-         tech=["Python", "Pandas", "NumPy", "Seaborn", "Jupyter"]),
 ]
 TOOLS = {"Python": "python", "JavaScript": "javascript", "HTML": "html5", "CSS": "css", "PyTorch": "pytorch",
          "TensorFlow": "tensorflow", "Scikit-Learn": "scikitlearn", "Pandas": "pandas", "NumPy": "numpy",
@@ -389,7 +383,7 @@ def header(d, m):
         y1, ns, y2, y3, ys = ty, 40, ty + 54, ty + 94, ty + 164; mono = 15
         segs = [("~/github", A3), ("$", MUTED), ("whoami", TEXT)]; tot = sum(c.tw(t, "mono", 400, 15) + c.tw(" ", "mono", 400, 15) for t, _ in segs) - c.tw(" ", "mono", 400, 15); xx = (W - tot) / 2
     else:
-        y1, ns, y2, y3, ys = 186, 70, 272, 322, 452; mono = 20; segs = [("~/github", A3), ("$", MUTED), ("whoami", TEXT)]; xx = x0
+        y1, ns, y2, y3, ys = 122, 70, 208, 258, 388; mono = 20; segs = [("~/github", A3), ("$", MUTED), ("whoami", TEXT)]; xx = x0
     gapw = c.tw(" ", "mono", 400, 15 if m else 20)
     for t, col in segs:
         t = t.strip(); c.add(c.text(xx, y1, t, "mono", 400, 15 if m else 20, col)); xx += c.tw(t, "mono", 400, 15 if m else 20) + gapw
@@ -398,7 +392,7 @@ def header(d, m):
     hs = 17 if m else 26
     lines = c.wrap(HEADLINE, "sans", 500, hs, W - 56 if m else W - x0 - 40)
     for li, ln in enumerate(lines): c.add(c.text(W / 2 if m else x0, y3 + li * hs * 1.35, ln, "sans", 500, hs, A4, "middle" if m else "start"))
-    yt = (y3 + len(lines) * hs * 1.35 + 22) if m else 380; tsz = 14 if m else 24; P = len(ROLES) * 4.4
+    yt = (y3 + len(lines) * hs * 1.35 + 22) if m else 316; tsz = 14 if m else 24; P = len(ROLES) * 4.4
     pw = c.tw("> ", "mono", 400, tsz)
     slots = []
     for ri, role in enumerate(ROLES):
@@ -436,12 +430,12 @@ def about(d, m):
     items = [(q, False) if j == 0 else (a, True) for (q, a) in CHAT for j in (0, 1)]
     for i, (t, ans) in enumerate(items):
         lines = c.wrap(t, "sans", 500, fs, maxbw - 2 * px); bw = max(c.tw(l, "sans", 500, fs) for l in lines) + 2 * px; bh = len(lines) * lh + 2 * py
-        bx = W - pad - bw if ans else pad; Ti = 1.5 + i * 2.5
+        bx = pad if ans else W - pad - bw; Ti = 1.5 + i * 2.5
         fill, tc = (A1, INK) if ans else ("#16233A", TEXT)
         g = f'<rect x="{n(bx)}" y="{n(y)}" width="{n(bw)}" height="{n(bh)}" rx="{n(min(20, bh / 2))}" fill="{fill}"/>'
         for li, l in enumerate(lines): g += c.text(bx + px, y + py + fs * .95 + li * lh, l, "sans", 500, fs, tc)
         c.add(f'<g class="cb{i}">{g}</g>')
-        iw, ih = (52, 34) if m else (64, 40); ix = W - pad - iw if ans else pad
+        iw, ih = (52, 34) if m else (64, 40); ix = pad if ans else W - pad - iw
         dots = "".join(f'<circle class="dt" cx="{n(ix + iw * (.28 + .22 * q))}" cy="{n(y + ih / 2)}" r="{3.4 if m else 4}" fill="{TEXT if not ans else INK}" style="animation-delay:{q * .15}s"/>' for q in range(3))
         c.add(f'<g class="ty{i}" opacity="0"><rect x="{n(ix)}" y="{n(y)}" width="{iw}" height="{ih}" rx="{ih / 2}" fill="{fill}"/>{dots}</g>')
         c.rule(f".cb{i}", f"animation:cb{i} {P}s ease-out infinite"); c.rule(f".ty{i}", f"animation:ty{i} {P}s linear infinite")
@@ -784,7 +778,7 @@ def project(d, m, i):
 def button(kind):
     W, H = 360, 92; email = kind == "email"
     c = Card("btn-" + kind, W, H, "Email me" if email else "Connect on LinkedIn")
-    lab, sub, nm, col = ("Email", EMAIL, "Gmail", ICONS["gmail"]["hex"]) if email else ("LinkedIn", "linkedin.com/in/rohaan-mangi", "LinkedIn", "0A66C2")
+    lab, sub, nm, col = ("Email", EMAIL, "Gmail", ICONS["gmail"]["hex"]) if email else ("LinkedIn", "linkedin.com/in/rohaanmangi", "LinkedIn", "0A66C2")
     c.defs.append(f'<linearGradient id="ug" x1="0" x2="1"><stop offset="0" stop-color="{A3}"/><stop offset=".5" stop-color="{A1}"/><stop offset="1" stop-color="{A2}"/></linearGradient><filter id="gl" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="4"/></filter>')
     c.add(f'<circle cx="52" cy="44" r="25" fill="#F3EEE6"/>' + logo(nm, 52, 44, 28, "#" + col.lstrip("#")),
           c.text(94, 44, lab, "sans", 700, 28, TEXT), c.text(94, 66, sub, "mono", 400, 12, MUTED),
@@ -830,10 +824,12 @@ def main():
         cards += [header(d, m), about(d, m), stack(d, m), statsrow(d, m), streak(d, m), tetris(d, m), activity(d, m), footer(d, m)]
         cards += [project(d, m, i) for i in range(len(PROJECTS))]
     cards += [button("email"), button("linkedin")]
+    keep = {f"{c.name}.svg" for c in cards}
+    for old in OUT.glob("*.svg"):
+        if old.name not in keep: old.unlink()
     for c in cards:
         s = c.svg(); (OUT / f"{c.name}.svg").write_text(s); print(f"  {c.name + '.svg':26}{len(s) / 1024:7.1f} KB  {c.w}x{n(c.h)}")
     if not STATIC: write_readme()
 
 if __name__ == "__main__":
     main()
-    
