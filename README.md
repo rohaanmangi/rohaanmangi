@@ -40,16 +40,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rohaanmangi/Xander-Restaurant-AI-Assistant"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-3-m.svg"><img src="profile/cards/project-3.svg" width="100%" alt="Xander-Restaurant-AI-Assistant"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rohaanmangi/EDA-Project"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-4-m.svg"><img src="profile/cards/project-4.svg" width="100%" alt="EDA-Project"></picture></a>
-</p>
-
-<p align="center">
   <a href="mailto:rohaanmangi16@gmail.com"><img src="profile/cards/btn-email.svg" width="46%" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/rohaan-mangi-016891347"><img src="profile/cards/btn-linkedin.svg" width="46%" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/rohaanmangi"><img src="profile/cards/btn-linkedin.svg" width="46%" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
