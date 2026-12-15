@@ -32,11 +32,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rohaanmangi/AI-Development-Agents"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-1-m.svg"><img src="profile/cards/project-1.svg" width="100%" alt="AI-Development-Agents"></picture></a>
+  <a href="https://github.com/rohaanmangi/hallucinot"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-1-m.svg"><img src="profile/cards/project-1.svg" width="100%" alt="HalluciNot"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rohaanmangi/Xander-Langgraph-Bot"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-2-m.svg"><img src="profile/cards/project-2.svg" width="100%" alt="Xander-Langgraph-Bot"></picture></a>
+  <a href="https://github.com/rohaanmangi/AI-Development-Agents"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-2-m.svg"><img src="profile/cards/project-2.svg" width="100%" alt="AI-Development-Agents"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohaanmangi/Xander-Langgraph-Bot"><picture><source media="(max-width: 600px)" srcset="profile/cards/project-3-m.svg"><img src="profile/cards/project-3.svg" width="100%" alt="Xander-Langgraph-Bot"></picture></a>
 </p>
 
 <p align="center">
